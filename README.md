@@ -27,7 +27,7 @@ O sistema realiza:
 ## Como Executar o Projeto
 
 ### 1 - Download dos arquivos
-Baixe os arquivos do projeto e insira-os na pasta C:\xampp\htdocs
+Baixe os arquivos do projeto e insira-os na pasta ```C:\xampp\htdocs```
 
 ### 2 - Instale as dependências
 Abra o projeto e execute no terminal (na raiz do projeto):
